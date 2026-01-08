@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explication - TP 3</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        /* Styles spécifiques pour la page d'explication */
+        .conteneur-explication {
+            max-width: 800px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 40px;
+            border-left: 5px solid #633;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .paragraphe-analyse {
+            line-height: 1.8;
+            text-align: justify;
+            color: #333;
+            font-size: 1.1em;
+        }
+        .retour-accueil {
+            display: inline-block;
+            margin-top: 30px;
+            color: #633;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .retour-accueil:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <main class="conteneur-explication">
+        <h1>Analyse du  TP4</h1>
+        
+        <div class="paragraphe-analyse">
+            Le TP 4 m'a permis d'approfondir l'utilisation avancée des sélecteurs CSS sans toucher au HTML.  
+            Dans le deuxième exercice, j'ai utilisé les sélecteurs d'attributs pour détecter les extensions de fichiers (.pdf, .doc) et la langue via <code>hreflang</code>, ce qui m'a permis d’ajouter automatiquement des icônes et des drapeaux avec <code>::before</code> et <code>::after</code>.  
+            Le troisième exercice portait sur les pseudo-classes de structure (:nth-child, :nth-of-type) pour regrouper et colorer des lignes de tableau selon leur thème, tout en stylisant correctement l’en-tête et le pied.  
+            Ce TP m'a appris à cibler les éléments de manière précise dans le DOM, rendant mon CSS plus puissant, modulable et facile à maintenir.
+        </div>
+        
+        <a href="../index.html" class="retour-accueil">← Retour à la liste des TP</a>
+    </main>
+
+    <footer class="pied-page">
+        <p>IUT Bobigny - BUT MMI - Développement Front</p>
+    </footer>
+
+</body>
+</html>

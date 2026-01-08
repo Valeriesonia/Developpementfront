@@ -1,0 +1,174 @@
+:root {
+    --aubergine: #3b1432;
+    --aubergine-soft: #6a2c55;
+    --beige: #f6f1ea;
+    --ink: #1f1f1f;
+    --muted: #8d8d8d;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+    background: var(--beige);
+    color: var(--ink);
+    line-height: 1.6;
+}
+
+/* ===== LAYOUT ===== */
+.layout {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 60px;
+    padding: 40px;
+}
+
+/* ===== SIDE TITLE ===== */
+.side-title h1 {
+    font-size: 3.8rem;
+    line-height: 0.95;
+    color: var(--aubergine);
+    position: sticky;
+    top: 40px;
+    margin: 0;
+}
+
+/* ===== COLLECTION ===== */
+.collection {
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+}
+
+/* ===== WORK CARD ===== */
+.work-card {
+    background: #fff;
+    padding: 20px 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.work-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.number {
+    font-size: 1.4rem;
+    color: var(--aubergine-soft);
+    font-weight: 600;
+}
+
+.content h2 {
+    margin: 5px 0 12px;
+    font-size: 1.6rem;
+    color: var(--aubergine);
+}
+
+.ux-goal {
+    font-size: 0.9rem;
+    color: var(--muted);
+    margin-bottom: 15px;
+}
+
+/* ===== LINKS ===== */
+.links {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.links a, .links button {
+    text-decoration: none;
+    font-size: 0.9rem;
+    padding: 6px 12px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.links a.primary {
+    background: var(--aubergine-soft);
+    color: #fff;
+}
+
+.links a.primary:hover {
+    background: var(--aubergine);
+}
+
+.links button.secondary {
+    background: none;
+    color: var(--muted);
+    font-style: italic;
+    border: 1px solid var(--muted);
+}
+
+.links button.secondary:hover {
+    color: var(--aubergine);
+    border-color: var(--aubergine);
+}
+
+/* ===== DEBRIEFING TOGGLE ===== */
+.desc {
+    margin-top: 12px;
+    font-size: 0.9rem;
+    color: var(--ink);
+    line-height: 1.5;
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: max-height 0.4s ease, opacity 0.4s ease, padding 0.4s ease;
+}
+
+.desc.active {
+    max-height: 500px; /* suffisamment grand pour tout le texte */
+    opacity: 1;
+    padding-top: 10px;
+}
+
+/* ===== FOOTER ===== */
+.bottom {
+    padding: 40px;
+    font-size: 0.8rem;
+    color: var(--muted);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+    .layout {
+        grid-template-columns: 1fr;
+    }
+
+    .side-title h1 {
+        font-size: 2.8rem;
+        position: static;
+        margin-bottom: 30px;
+    }
+}
+
+/* ===== PHOTO FLOTTANTE ===== */
+.floating-photo {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--aubergine);
+    opacity: 0.9;
+    transition: transform 0.3s ease, opacity 0.3s ease, box-shadow 0.3s ease;
+    z-index: 1000;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.floating-photo:hover {
+    transform: scale(1.15);
+    opacity: 1;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}

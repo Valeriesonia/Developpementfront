@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>TP 2 - Exercice 2</title>
+    <link rel="stylesheet" href="../../style.css">
+    <style>
+    .conteneur-accueil {
+        max-width: 1000px;
+        margin: 40px auto;
+        padding: 20px;
+        text-align: center;
+    }
+    .grille-tp {
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+        margin-top: 30px;
+    }
+    .carte-tp {
+        background: #f9f9f9;
+        border: 1px solid #ddd;
+        padding: 20px;
+        border-radius: 8px;
+        flex: 1;
+    }
+    .bouton {
+        display: inline-block;
+        background: #633;
+        color: white;
+        padding: 10px 15px;
+        text-decoration: none;
+        border-radius: 5px;
+        margin-top: 10px;
+        
+    }
+      .retour-accueil {
+    display: inline-block;
+    margin-top: 30px;
+     color: #633;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  .retour-accueil:hover {
+            text-decoration: underline;
+  }
+</style>
+</head>
+<body>
+
+    <main class="conteneur-accueil">
+        <h1>Exercice 2 : Trois méthodes de mise en page</h1>
+        <p>Conformément à la consigne, j'ai réalisé ce design de trois manières différentes </p>
+
+        <div class="grille-tp">
+            <div class="carte-tp">
+                <h3>Méthode 1</h3>
+                <p>CSS Grid sans grid-area</p>
+                <a href="sansZonesNommées/exercice2_SanszoneNommés.html" class="bouton">Voir la version</a>
+            </div>
+
+            <div class="carte-tp">
+                <h3>Méthode 2</h3>
+                <p>CSS Grid avec zones nommées</p>
+                <a href="AvecZonnesNommées/exercice2_AveczoneNommés.html" class="bouton">Voir la version</a>
+            </div>
+
+            <div class="carte-tp">
+                <h3>Méthode 3</h3>
+                <p>CSS Flexbox (HTML modifié)</p>
+                <a href="flexbox/exercice2FlexBox.html" class="bouton">Voir la version</a>
+            </div>
+        </div>
+    </main>
+</body>
+
+ <a href="../../index.html" class="retour-accueil">← Retour à la liste des TP</a>
+
+</html>

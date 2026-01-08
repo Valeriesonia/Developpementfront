@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>TP7 – Exercices</title>
+
+  <!-- Style global -->
+  <link rel="stylesheet" href="../css/style.css">
+
+  <style>
+    :root {
+        --cream: #FFF2DE;
+        --rose-light: #EBADBD;
+        --rose-soft: #E6B0AF;
+        --rose-deep: #D46A7E;
+        --text-dark: #3A2A2A;
+    }
+
+    body {
+        background: var(--cream);        /* Fond beige */
+        color: var(--text-dark);
+        font-family: "Poppins", Arial, sans-serif;
+        padding: 20px;
+    }
+
+    .tp-container {
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+        margin: 0 auto;
+        max-width: 1400px;
+    }
+
+    /* Bloc d'exercice */
+    .exercice-block {
+        background: #ffffff;             /* Blanc pur */
+        border: 2px solid var(--rose-soft);
+        border-radius: 14px;
+        padding: 25px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    }
+
+    .exercice-block h3 {
+        color: var(--rose-deep);
+        font-size: 24px;
+        margin-bottom: 15px;
+        font-weight: 700;
+    }
+
+    /* Iframe = dans une "carte" propre */
+    iframe {
+        width: 100%;
+        height: 700px;
+        border: 2px solid var(--rose-light);
+        border-radius: 6px;
+        background: white;
+    }
+
+    /* Zone commentaire */
+    .commentaire {
+        background: #ffffff;
+        border-left: 6px solid var(--rose-deep);
+        padding: 18px 20px;
+        border-radius: 10px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        margin-top: 15px;
+    }
+
+    .commentaire h4 {
+        margin-bottom: 10px;
+        color: var(--rose-deep);
+        font-size: 18px;
+    }
+
+    .commentaire p {
+        color: var(--text-dark);
+        font-size: 15px;
+        line-height: 1.5;
+    }
+</style>
+</head>
+
+<body>
+
+  <h2 style="margin:20px;">TP7 – Exercices 1 et 3</h2>
+
+  <div class="tp-container">
+
+    <!-- ==================== EXERCICE 1 ==================== -->
+    <section class="exercice-block">
+      <h3>Exercice 1</h3>
+
+      <iframe src="ex1/index.html" style="height:650px;"></iframe>
+
+      <div class="commentaire">
+        <h3>Commentaire – Exercice 1</h3>
+      
+        <p>
+          Cet exercice demandait de dessiner plusieurs figures différentes dans un
+          élément <code>canvas</code> : des cercles concentriques, une poule tracée
+          sur une grille, un damier et un quadrillage courbe. Ensuite, il fallait
+          afficher ces quatre dessins dans un seul et même canvas, avec un bouton
+          permettant de passer d’une figure à l’autre en boucle.
+        </p>
+      
+        <p>
+          Ce travail impliquait plusieurs notions importantes : gestion du contexte
+          2D, tracés de segments, cercles, grilles, calculs de coordonnées, fonctions
+          dédiées pour chaque dessin, remise à zéro du canvas, et enfin la logique
+          JavaScript nécessaire pour enchaîner les affichages via un bouton. C’était
+          un exercice très complet, autant en mathématiques qu’en JavaScript.
+        </p>
+      
+        <p>
+          Le niveau de difficulté était assez élevé pour moi, surtout au niveau de la
+          figure (b) avec la poule. Il a fallu reprendre chaque coordonnée, segment par 
+          segment, et recalculer toutes les positions dans la grille. C’est de loin la 
+          partie la plus longue et la plus fastidieuse : elle demande une très grande 
+          précision et beaucoup de tests avant d’obtenir une forme correcte. Les autres 
+          figures étaient plus simples, mais restaient techniques.
+        </p>
+      
+        <p>
+          L’exercice est très formateur parce qu’il oblige à comprendre réellement le 
+          fonctionnement du canvas, la notion de repère, et la manière d’organiser son 
+          code en plusieurs fonctions indépendantes. Cela demande aussi de structurer 
+          son raisonnement et de travailler proprement, sinon on se perd très vite dans 
+          les calculs.
+        </p>
+      
+        <p>
+          Au final, je suis satisfaite du résultat : toutes les figures s’affichent
+          correctement, et le bouton permet bien de parcourir les dessins les uns après 
+          les autres. Même si la réalisation a été longue et particulièrement difficile
+          pour la poule, l’ensemble fonctionne comme prévu.
+        </p>
+      </div>
+      
+    </section>
+
+
+    <!-- ==================== EXERCICE 3 ==================== -->
+    <section class="exercice-block">
+      <h3>Exercice 3</h3>
+
+      <iframe src="ex3/index.html" style="height:420px;"></iframe>
+
+      <div class="commentaire">
+        <h3>Commentaire – Exercice 3</h3>
+      
+        <p>
+          Cet exercice consistait à créer un rectangle dans un canvas 300×300, puis à le
+          rendre totalement interactif grâce à plusieurs boutons permettant de modifier sa
+          largeur, sa hauteur, sa couleur, son style (plein ou contour) et même sa
+          visibilité. Le rectangle devait réagir immédiatement aux actions de
+          l’utilisateur, ce qui m’a obligée à bien structurer la fonction d’affichage et à
+          gérer les mises à jour du canvas à chaque clic.
+        </p>
+      
+        <p>
+          Les connaissances mobilisées sont principalement l’utilisation du canvas en
+          JavaScript (dessin, effacement, tracés, couleurs), mais aussi la gestion des
+          événements <code>onclick</code>, la manipulation de variables pour conserver
+          l’état du rectangle, et la mise en place d’une logique cyclique pour les
+          couleurs et les tailles. C’est un bon exercice pour comprendre comment relier le
+          HTML, le CSS et le JavaScript autour d’un même élément graphique.
+        </p>
+      
+        <p>
+          La difficulté était raisonnable : il fallait surtout organiser correctement les
+          différentes actions et penser à redessiner le canvas à chaque modification. Une
+          fois la structure mise en place, le reste était logique et agréable à faire.
+        </p>
+      
+        <p>
+          L’exercice est très utile pour le développement Front, car il montre comment
+          créer des éléments interactifs et réactifs pour l’utilisateur. C’est une base
+          pour comprendre comment fonctionnent les interfaces dynamiques.
+        </p>
+      
+        <p>
+          Le résultat obtenu fonctionne parfaitement : toutes les actions s’enchaînent
+          comme prévu, et le rectangle réagit immédiatement aux boutons. C’était un
+          exercice vraiment sympa à réaliser, car on voit directement le côté interactif
+          et visuel de ce qu’on programme.
+        </p>
+      </div>
+      
+    </section>
+
+  </div>
+
+</body>
+</html>

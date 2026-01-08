@@ -1,0 +1,50 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #f4f4f4;
+    padding: 40px;
+    text-align: center;
+}
+
+/* --- LE MENU STICKY --- */
+nav {
+    background-color: #333;
+    padding: 10px 0;
+    position: -webkit-sticky; /* Pour Safari */
+    position: sticky;        /*  */
+    top: 0;                  /* Se colle tout en haut [cite: 145] */
+    z-index: 1000;
+    transition: background-color 0.3s;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav li {
+    margin: 0 15px;
+    color: white;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Classe ajoutée par le JavaScript lors du scroll */
+.is-sticky {
+    background-color: #e67e22 !important; /* Couleur orange pour le relief */
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+p {
+    padding: 20px;
+}

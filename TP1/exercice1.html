@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercice 1 - TP1</title>
+    <link rel="stylesheet" href="exo1css.css">
+  
+
+</head>
+<body>
+
+
+    <main class="page-exercice">
+        
+        <section class="boite-conteneur">
+            <header class="entete-rouge">
+                <div class="groupe-titre">
+                    <h1>FLEX CONTAINER</h1>
+                    <p>(élément parent)</p>
+                </div>
+                <div class="options-affichage">
+                    <div class="badge-code pointilles">display: flex</div>
+                    <div class="badge-code pointilles">display: inline-flex</div>
+                </div>
+            </header>
+
+            <table class="tableau-flex">
+                <thead>
+                    <tr>
+                        <th>flex-direction</th>
+                        <th>flex-wrap</th>
+                        <th>justify-content</th>
+                        <th>align-items</th>
+                        <th>align-content</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="labels-axes">
+                        <td colspan="2"></td>
+                        <td>Axe principal (Main)</td>
+                        <td colspan="2">Axe secondaire (Cross)</td>
+                    </tr>
+                    <tr>
+                        <td class="liste-proprietes">
+                            <span class="valeur-active">row</span><br>
+                            row-reverse<br>
+                            column<br>
+                            column-reverse
+                        </td>
+                        <td class="liste-proprietes">
+                            <span class="valeur-active">no-wrap</span><br>
+                            wrap<br>
+                            wrap-reverse
+                        </td>
+                        <td class="liste-proprietes">
+                            <span class="valeur-active">flex-start</span><br>
+                            flex-end<br>
+                            center<br>
+                            space-between<br>
+                            space-around<br>
+                            space-evenly
+                        </td>
+                        <td class="liste-proprietes">
+                            <span class="valeur-active">flex-start</span><br>
+                            flex-end<br>
+                            center<br>
+                            baseline<br>
+                            stretch
+                        </td>
+                        <td class="liste-proprietes">
+                            <span class="valeur-active">flex-start</span><br>
+                            flex-end<br>
+                            center<br>
+                            space-between<br>
+                            space-around<br>
+                            stretch
+                        </td>
+                    </tr>
+                    <tr>
+                        <td colspan="2" class="cellule-flex-flow">
+                            <strong>flex-flow</strong><br>
+                            flex-direction + flex-wrap
+                        </td>
+                        <td colspan="3"></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="boite-items">
+            <header class="entete-rouge">
+                <div class="groupe-titre">
+                    <h1>FLEX ITEMS</h1>
+                    <p>(élément enfant)</p>
+                </div>
+                <div class="apercu-items">
+                    <div class="bloc-item">ITEM 1</div>
+                    <div class="bloc-item">ITEM 2</div>
+                    <div class="bloc-item">ITEM 3</div>
+                </div>
+            </header>
+
+            <div class="proprietes-items">
+                <div class="ligne-propriete">
+                    <div class="etiquette">order</div>
+                    <div class="valeur-chiffre">0</div>
+                    <div class="raccourci-flex">flex: 0 1 auto</div>
+                </div>
+                <div class="ligne-propriete">
+                    <div class="etiquette">flex-grow</div>
+                    <div class="valeur-chiffre">0</div>
+                </div>
+                <div class="ligne-propriete">
+                    <div class="etiquette">flex-shrink</div>
+                    <div class="valeur-chiffre">1</div>
+                </div>
+                <div class="ligne-propriete">
+                    <div class="etiquette">flex-basis</div>
+                    <div class="valeur-chiffre">auto</div>
+                </div>
+                <div class="ligne-propriete align-self-container">
+                    <div class="etiquette">align-self</div>
+                    <div class="valeur-chiffre">auto</div>
+                </div>
+            </div>
+        </section>
+
+       
+    </main>
+</body>
+
+ <a href="../index.html" class="retour-accueil">← Retour à la liste des TP</a>
+</html>

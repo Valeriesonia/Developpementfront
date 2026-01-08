@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explication - TP 3</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        /* Styles spécifiques pour la page d'explication */
+        .conteneur-explication {
+            max-width: 800px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 40px;
+            border-left: 5px solid #633;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .paragraphe-analyse {
+            line-height: 1.8;
+            text-align: justify;
+            color: #333;
+            font-size: 1.1em;
+        }
+        .retour-accueil {
+            display: inline-block;
+            margin-top: 30px;
+            color: #633;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .retour-accueil:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <main class="conteneur-explication">
+        <h1>Analyse du  TP3</h1>
+        
+        <div class="paragraphe-analyse">
+            Ce TP m'a permis de me familiariser avec le Responsive Web Design via les Media Queries.  
+            Dans le premier exercice, j'ai ajusté les couleurs de fond selon des points de rupture à 960px et 480px.  
+            Le second exercice était plus challengeant : réorganiser un layout complet (header, articles, footer) pour passer de trois colonnes sur grand écran à une seule colonne sur mobile.  
+            J'ai utilisé CSS Grid et <code>grid-template-areas</code> pour contrôler l’ordre visuel sans toucher au HTML.  
+            La difficulté principale était de faire s’imbriquer les blocs parfaitement à chaque palier, mais ce TP m'a vraiment montré l’importance d’une mise en page flexible pour tous les écrans.
+        </div>
+        
+        <a href="../index.html" class="retour-accueil">← Retour à la liste des TP</a>
+    </main>
+
+    <footer class="pied-page">
+        <p>IUT Bobigny - BUT MMI - Développement Front</p>
+    </footer>
+
+</body>
+</html>
